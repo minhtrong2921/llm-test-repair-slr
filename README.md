@@ -1,13 +1,13 @@
 # LLM-Based Automated Test Repair: A Systematic Review and Taxonomy (supplementary material)
 
-This repository holds the supplementary material for the paper *LLM-Based Automatic Test Repair: A Systematic Review and Taxonomy*. It covers 26 primary studies published from 2022 to December 2026. The last search was run on 13/12/2026.
+This repository holds the supplementary material for the paper *LLM-Based Automatic Test Repair: A Systematic Review and Taxonomy*. It covers 21 primary studies published from 2022 to December 2026. The last search was run on 13/12/2026.
 
 ## Contents
 
 | File | Description |
 |---|---|
 | `search_log.md` | Exact query for each database (arXiv, IEEE Xplore, ACM DL, ScienceDirect), record counts, PRISMA numbers, full-text exclusions with reasons |
-| `data/included_studies.csv` | The 26 included studies (ID, short name, reference number in the paper, full reference) |
+| `data/included_studies.csv` | The 21 included studies (ID, short name, reference number in the paper, full reference) |
 | `data/extraction_table.csv` | Data extracted from each study: test type, LLM, approach, dataset, metrics, main results, and limitations (Table II of the paper) |
 | `data/taxonomy_labels.csv` | Labels on the three taxonomy axes: repair target (T1–T4), LLM technique (K1–K4), input context (C1–C5) |
 | `data/quality_assessment.csv` | Quality scores QA1–QA6 for each study (1 = yes, 0.5 = partly, 0 = no) |

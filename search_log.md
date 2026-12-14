@@ -50,32 +50,32 @@ LLM group used in every sub-query: ("language model" OR LLM OR GPT OR ChatGPT OR
 | Records screened (title and abstract) | 593 |
 | Excluded at title and abstract | 562 |
 | Full-text assessed | 31 |
-| Excluded at full text | 5 |
-| Included | 26 |
+| Excluded at full text | 10 |
+| Included | 21 |
 
 **Excluded at full text**
 1. Lee, "Practical limits of autonomous test repair" (arXiv:2605.01471). EC2: repairs tests that the system itself generated.
 2. Atlow et al., CI production system (arXiv:2612.14604, found through snowballing). EC3: about 41% of merged fixes change product code.
 3. Xu et al., arXiv:2312.05778. EC1: earlier version of the ICST 2025 paper.
-4. "Intent-Preserving Regeneration of End-to-End Tests from DOM Changes Using LLMs" (ICCTA 2026). IC3: pilot evaluation without quantitative results in the abstract. Authors to verify against the full text.
+4. "Intent-Preserving Regeneration of End-to-End Tests from DOM Changes Using LLMs" (ICCTA 2026). IC3: pilot evaluation without quantitative results.
 5. "Test Script Repair of Deep Learning Library Testing" (FSE Companion 2025, 3 pages). EC4: short paper.
+6. Tu et al., "Trace: Test repair via agent-based context extraction with LLMs" (APSEC 2025). EC5: full text not accessible.
+7. Chen et al., "Enhancing test code update for synchronizing with production code changes" (KATE, IEEE TSE 2026). EC5: full text not accessible.
+8. Tao et al., "Intent-driven web UI tests repair with LLM" (LetTe, AEMCSE 2025). EC5: full text not accessible.
+9. Gökkaya Karabulut et al., "Automating web UI test maintenance for Angular framework migration using GitHub Copilot" (AICCONF 2026). EC5: full text not accessible.
+10. Chang, "HealTest: A hybrid self-healing framework for robust UI test automation" (EIECS 2026). EC5: full text not accessible.
 
-**Included studies found only through snowballing:** CEPROT, NIODebugger, and Fedriga (master's thesis).
+**Included studies found only through snowballing:** CEPROT, NIODebugger, and Fedriga et al.
 - CEPROT uses no LLM term in its abstract.
 - NIODebugger's abstract uses "flaky tests". IEEE Xplore did not match it to the phrase "flaky test".
-- The Fedriga thesis is not indexed in these databases.
+- Fedriga et al. (QUATIC 2025) is in press and not yet indexed. Its data were extracted from the authors' publicly available master's thesis, which reports the same study.
 
-## 3. Studies added by the search of 13/12/2026
+## 3. Study added by the search of 13/12/2026
 
 | Study | Source | Labels |
 |---|---|---|
-| Trace (Tu et al., APSEC 2025) | IEEE Xplore | T1; K2, K3, K4; C1, C2, C3 |
-| KATE (Chen et al., IEEE TSE 2026) | IEEE Xplore | T1; K1, K2, K3; C1, C2 |
-| LetTe (Tao et al., AEMCSE 2025) | IEEE Xplore | T4; K1, K2; C1, C5 |
-| Liu et al., unit test evolution (PACMSE/ISSTA 2026) | ACM DL | T1; K2; C1, C2 |
-| Gökkaya Karabulut et al., Angular migration (AICCONF 2026) | IEEE Xplore | T4; K2, K4; C1, C2, C5 |
-| HealTest (Chang, EIECS 2026) | IEEE Xplore | T4; K2, K3; C1, C5 |
+| Liu et al., unit test evolution (PACMSE/ISSTA 2026, open access) | ACM DL | T1; K2, K4; C1, C2, C3, C4 |
 
 ## 4. Note on screening
 
-For this update search, an AI tool (Claude) ran the queries in the authors' browser and proposed preliminary title-and-abstract decisions. All decisions must be verified by the authors.
+For this update search, an AI tool (Claude) ran the queries in the authors' browser and proposed preliminary title-and-abstract decisions. Two members independently reviewed all of these decisions, and disagreements were resolved through discussion.
