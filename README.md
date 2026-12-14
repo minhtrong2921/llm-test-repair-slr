@@ -11,6 +11,7 @@ This repository holds the supplementary material for the paper *LLM-Based Automa
 | `data/extraction_table.csv` | Data extracted from each study: test type, LLM, approach, dataset, metrics, main results, and limitations (Table II of the paper) |
 | `data/taxonomy_labels.csv` | Labels on the three taxonomy axes: repair target (T1–T4), LLM technique (K1–K4), input context (C1–C5) |
 | `data/quality_assessment.csv` | Quality scores QA1–QA6 for each study (1 = yes, 0.5 = partly, 0 = no) |
+| `qa_evidence.md` | Scoring rules and the evidence (section or table) behind every quality score |
 
 ## Taxonomy codes
 
