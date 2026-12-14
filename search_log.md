@@ -1,0 +1,81 @@
+# Supplementary material: search and screening log
+
+Search date: 13/12/2026. Publication window: 2022 to 2026.
+
+## 1. Queries per database
+
+**arXiv** (export API; titles and abstracts; categories cs.SE or cs.AI; submitted 2022-01-01 to 2026-12-13)
+
+```
+(ti/abs: "large language model" OR "language model" OR LLM OR GPT OR ChatGPT OR "generative AI" OR "code LLM" OR agent)
+AND (ti/abs: "test repair" OR "test case repair" OR "test maintenance" OR "test update" OR "test case update"
+     OR "test evolution" OR "co-evolution" OR "broken test" OR "obsolete test" OR "flaky test"
+     OR "test script repair" OR "locator repair")
+AND (cat:cs.SE OR cat:cs.AI) AND submittedDate:[202201010000 TO 202612132359]
+```
+
+**IEEE Xplore** (Command Search, All Metadata, year range 2022 to 2026). The field-by-field version exceeded the limit on search terms and returned no results.
+
+```
+("large language model" OR "language model" OR LLM OR GPT OR ChatGPT OR "generative AI" OR "code LLM" OR agent)
+AND ("test repair" OR "test case repair" OR "test maintenance" OR "test update" OR "test case update"
+     OR "test evolution" OR "co-evolution" OR "broken test" OR "obsolete test" OR "flaky test"
+     OR "test script repair" OR "locator repair")
+```
+
+**ACM Digital Library** (Advanced Search; Title, Abstract, and Keywords; E-Publication Date 2022 to 2026). The query is the same string applied to each of the three fields.
+
+**ScienceDirect** (Title, abstract, keywords; years 2022 to 2026). The query was split into four sub-queries because ScienceDirect allows at most eight Boolean connectors per field. The LLM group was shortened: "language model" subsumes "large language model", and LLM subsumes "code LLM".
+
+| Sub-query | Test-term group | Records |
+|---|---|---|
+| q1 | "test repair" OR "test case repair" OR "test maintenance" | 4 |
+| q2 | "test update" OR "test case update" OR "test evolution" | 3 |
+| q3 | "co-evolution" OR "broken test" OR "obsolete test" | 141 |
+| q4 | "flaky test" OR "test script repair" OR "locator repair" | 1 |
+
+LLM group used in every sub-query: ("language model" OR LLM OR GPT OR ChatGPT OR "generative AI" OR agent).
+
+**Not used**
+- Scopus: not accessible to the authors.
+- SpringerLink: the search cannot be restricted to titles and abstracts. The full-text query returned 4,895 results.
+
+## 2. PRISMA counts
+
+| Step | Count |
+|---|---|
+| Records from databases | 624 (arXiv 277, IEEE Xplore 123, ACM DL 75, ScienceDirect 149) |
+| Records from other sources (snowballing) | 4 |
+| Duplicates removed (normalized-title match) | 35 |
+| Records screened (title and abstract) | 593 |
+| Excluded at title and abstract | 562 |
+| Full-text assessed | 31 |
+| Excluded at full text | 5 |
+| Included | 26 |
+
+**Excluded at full text**
+1. Lee, "Practical limits of autonomous test repair" (arXiv:2605.01471). EC2: repairs tests that the system itself generated.
+2. Atlow et al., CI production system (arXiv:2612.14604, found through snowballing). EC3: about 41% of merged fixes change product code.
+3. Xu et al., arXiv:2312.05778. EC1: earlier version of the ICST 2025 paper.
+4. "Intent-Preserving Regeneration of End-to-End Tests from DOM Changes Using LLMs" (ICCTA 2026). IC3: pilot evaluation without quantitative results in the abstract. Authors to verify against the full text.
+5. "Test Script Repair of Deep Learning Library Testing" (FSE Companion 2025, 3 pages). EC4: short paper.
+
+**Included studies found only through snowballing:** CEPROT, NIODebugger, and Fedriga (master's thesis).
+- CEPROT uses no LLM term in its abstract.
+- NIODebugger's abstract uses "flaky tests". IEEE Xplore did not match it to the phrase "flaky test".
+- The Fedriga thesis is not indexed in these databases.
+
+## 3. Studies added by the search of 13/12/2026
+
+| Study | Source | Labels |
+|---|---|---|
+| Trace (Tu et al., APSEC 2025) | IEEE Xplore | T1; K2, K3, K4; C1, C2, C3 |
+| KATE (Chen et al., IEEE TSE 2026) | IEEE Xplore | T1; K1, K2, K3; C1, C2 |
+| LetTe (Tao et al., AEMCSE 2025) | IEEE Xplore | T4; K1, K2; C1, C5 |
+| Liu et al., unit test evolution (PACMSE/ISSTA 2026) | ACM DL | T1; K2; C1, C2 |
+| Gökkaya Karabulut et al., Angular migration (AICCONF 2026) | IEEE Xplore | T4; K2, K4; C1, C2, C5 |
+| HealTest (Chang, EIECS 2026) | IEEE Xplore | T4; K2, K3; C1, C5 |
+
+## 4. Note on screening
+
+For this update search, an AI tool (Claude) ran the queries in the authors' browser and proposed preliminary title-and-abstract decisions. All decisions must be verified by the authors.
