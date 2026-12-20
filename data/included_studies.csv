@@ -19,4 +19,4 @@ S17,TUSR,[18],"S. Cao, M. Pan, and X. Li, “TUSR: A test unit-based framework f
 S18,Xu et al.,[37],"Z. Xu, Q. Li, and S. H. Tan, “Understanding and enhancing attribute prioritization in fixing web UI tests with LLMs,” in Proc. IEEE Conf. Softw. Testing, Verification and Validation (ICST), 2025, pp. 326–337, doi: 10.1109/ICST62969.2025.10989008."
 S19,TEBench,[16],"Y. Shang, Q. Zhang, H. Hu, C. Fang, L. Xiao, and Z. Chen, “Breaking, stale, or missing? Benchmarking coding agents on project-level test evolution,” arXiv:2605.06125, 2026."
 S20,TAM-Eval,[17],"E. Bruches et al., “TAM-Eval: Evaluating LLMs for automated unit test maintenance,” in Workshop on Validation, Analysis and Evolution of Software Tests (VST), SANER 2026, arXiv:2601.18241."
-S21,TestEvo-Bench,[39],"J. A. Wang, P. Nie, and K. Wang, “TestEvo-Bench: An executable and live benchmark for test and code co-evolution,” arXiv:2607.02469, 2026."
+S21,TestEvo-Bench,[39],"J. A. Wang, K. Wang, and P. Nie, “TestEvo-Bench: An executable and live benchmark for test and code co-evolution,” arXiv:2607.02469, 2026."
