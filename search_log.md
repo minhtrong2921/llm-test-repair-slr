@@ -79,3 +79,13 @@ LLM group used in every sub-query: ("language model" OR LLM OR GPT OR ChatGPT OR
 ## 4. Note on screening
 
 For this update search, an AI tool (Claude) ran the queries in the authors' browser and proposed preliminary title-and-abstract decisions. Two members independently reviewed all of these decisions, and disagreements were resolved through discussion.
+
+## 5. Publication status of the included studies (checked 18/12/2026)
+
+| Status | Studies |
+|---|---|
+| Peer-reviewed journal or conference main track (16) | TaRGET, UTFix, CEPROT, SYNTER, ReAccept, MuMuTestUp, CommitUp (ASE 2025), TestUpdater (ASE 2025), Liu et al., FlakyFix, FlakyDoctor, FlakyGuard, NIODebugger, TUSR, Xu et al. (ICST 2025), Fedriga et al. (QUATIC 2025, in press) |
+| Workshop paper (2) | Fulcini et al. (VST @ SANER 2026), TAM-Eval (VST @ SANER 2026) |
+| arXiv preprint, no peer-reviewed version found (3) | TEBench, Finding the Pivots, TestEvo-Bench |
+
+Findings that rest on the three preprints are treated as provisional in the paper. Re-check this status before any resubmission.
