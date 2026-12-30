@@ -12,6 +12,15 @@ This repository holds the supplementary material for the paper *LLM-Based Automa
 | `data/taxonomy_labels.csv` | Labels on the three taxonomy axes: repair target (T1–T4), LLM technique (K1–K4), input context (C1–C5) |
 | `data/quality_assessment.csv` | Quality scores QA1–QA6 for each study (1 = yes, 0.5 = partly, 0 = no) |
 | `qa_evidence.md` | Scoring rules and the evidence (section or table) behind every quality score |
+| `verify_counts.py` | Recomputes the numbers reported in the paper from the CSV files |
+
+## Reproducing the numbers
+
+```
+python verify_counts.py
+```
+
+The script needs Python 3.8 or later and no extra packages. It checks the PRISMA flow, the taxonomy counts, the language and platform counts, and the quality scores against the values in the paper.
 
 ## Taxonomy codes
 
@@ -30,8 +39,4 @@ This repository holds the supplementary material for the paper *LLM-Based Automa
 
 ## How to cite
 
-[Add the citation of the paper once it is published.]
-
-## License
-
-[Choose a license, e.g., CC BY 4.0 for the data.]
+The paper has not been published yet. The citation will be added after publication.
