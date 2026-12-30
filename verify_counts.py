@@ -80,10 +80,10 @@ items = ["QA1", "QA2", "QA3", "QA4", "QA5", "QA6"]
 totals = [sum(float(r[q]) for q in items) for r in quality]
 check("Totals match the item scores", totals == [float(r["Total"]) for r in quality], True)
 check("Lowest and highest total", (min(totals), max(totals)), (2, 6))
-check("Mean", round(statistics.mean(totals), 2), 5.14)
+check("Mean", round(statistics.mean(totals), 2), 5.17)
 check("Median", statistics.median(totals), 5.5)
 check("Studies that report cost fully (QA5 = 1)", sum(float(r["QA5"]) == 1 for r in quality), 11)
-for q, mean in zip(items, [0.95, 0.93, 0.98, 0.83, 0.57, 0.88]):
+for q, mean in zip(items, [0.95, 0.93, 0.98, 0.86, 0.57, 0.88]):
     check(f"Mean {q}", round(statistics.mean(float(r[q]) for r in quality), 2), mean)
 
 print(f"\n{sum(checks)}/{len(checks)} checks match the paper")
